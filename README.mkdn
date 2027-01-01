@@ -12,7 +12,7 @@ Initializing Repository
 
 Repo initialization:
 
-    $ repo init -u https://github.com/frosty-aosp/manifest.git -b ananas --git-lfs
+    $ repo init -u https://github.com/frosty-aosp/manifest.git -b ananas-vanilla --git-lfs
 
 
 sync repo :
